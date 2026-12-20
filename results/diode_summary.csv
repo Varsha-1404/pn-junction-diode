@@ -1,0 +1,14 @@
+category,label,value
+turn_on_1mA_V,Ge (Eg=0.67 eV),0.1790
+turn_on_1mA_V,Si (Eg=1.12 eV),0.5360
+turn_on_1mA_V,GaAs (Eg=1.42 eV),0.8930
+Si_turn_on_1mA_V,T=250K,0.6450
+Si_turn_on_1mA_V,T=300K,0.5360
+Si_turn_on_1mA_V,T=350K,0.4250
+Si_turn_on_1mA_V,T=400K,0.3120
+Si_junction,V_bi_V,0.6934
+Si_junction,xp_0V_um,0.2117
+Si_junction,xn_0V_um,0.2117
+Si_junction,W_0V_um,0.4235
+Si_junction,W_fwd_0.3V_um,0.3190
+Si_junction,W_rev_-3.0V_um,0.9774
